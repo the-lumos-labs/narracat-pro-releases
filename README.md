@@ -10,8 +10,8 @@ NarraCat Pro 是面向长篇小说与短剧的 AI 创作引擎。<br>
 你负责立意与取舍，它负责结构、推进与记忆——<br>
 让那个一直没写完的故事，从一念起笔，一路写到完结，而不在中途崩坏设定。
 
-[**下载 Mac 版**](https://pro-update.narracat.com/mac-arm64/latest.dmg) ·
-[**下载 Windows 版**](https://pro-update.narracat.com/win-x64/latest.exe) ·
+[**下载 Mac 版**](https://pro-update.narracat.com/mac-arm64/latest.dmg?src=github) ·
+[**下载 Windows 版**](https://pro-update.narracat.com/win-x64/latest.exe?src=github) ·
 [官网](https://narracat.com) ·
 [更新记录](https://github.com/the-lumos-labs/narracat-pro-releases/releases)
 
@@ -67,8 +67,8 @@ NarraCat Pro 是面向长篇小说与短剧的 AI 创作引擎。<br>
 
 | 系统 | 下载 | 第一次打开 |
 |---|---|---|
-| Mac（Apple 芯片，macOS 12 及以上） | [NarraCat Pro.dmg](https://pro-update.narracat.com/mac-arm64/latest.dmg) | 已签名并通过 Apple 公证，拖进「应用程序」后双击打开 |
-| Windows 10 / 11（64 位） | [NarraCat Pro 安装程序.exe](https://pro-update.narracat.com/win-x64/latest.exe) | 内测版安装包**还没有代码签名**，第一次运行会出现蓝色的「Windows 已保护你的电脑」，点 **「更多信息」→「仍要运行」** 即可 |
+| Mac（Apple 芯片，macOS 12 及以上） | [NarraCat Pro.dmg](https://pro-update.narracat.com/mac-arm64/latest.dmg?src=github) | 已签名并通过 Apple 公证，拖进「应用程序」后双击打开 |
+| Windows 10 / 11（64 位） | [NarraCat Pro 安装程序.exe](https://pro-update.narracat.com/win-x64/latest.exe?src=github) | 内测版安装包**还没有代码签名**，第一次运行会出现蓝色的「Windows 已保护你的电脑」，点 **「更多信息」→「仍要运行」** 即可 |
 
 暂不支持 Intel 芯片的 Mac 和 Linux。上面两个链接始终指向最新版本。
 
