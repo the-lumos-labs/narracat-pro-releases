@@ -106,8 +106,8 @@ NarraCat Pro 会在后台检查并下载新版本，退出 App 时自动装好�
 
 | 渠道 | 谁能看到 | 适合 |
 |---|---|---|
-| App 里的「设置 → 关于 → 报告问题」 | 只有维护者 | 出错、闪退、写作结果不对。会附上最近的运行日志（已去掉用户目录和常见格式的 Key），发送前可以预览 |
-| 本仓库的 [Issues](https://github.com/the-lumos-labs/narracat-pro-releases/issues) | 所有人 | 功能建议、使用讨论。**这里是公开的，请不要贴未发表的正文和 API Key** |
+| App 里的「设置 → 关于 → 报告问题」 | 只有维护者 | **推荐**：出错、闪退、写作结果不对，功能建议和疑问也从这里提。会附上最近的运行日志（已去掉用户目录和常见格式的 Key），发送前可以预览 |
+| 本仓库的 [Issues](https://github.com/the-lumos-labs/narracat-pro-releases/issues) | 所有人 | 装不上、打不开 App，用不了「报告问题」的时候。**这里是公开的，请不要贴未发表的正文和 API Key** |
 
 ## AI 生成内容声明
 
